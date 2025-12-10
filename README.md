@@ -1,6 +1,6 @@
-# Gadget Hub - MERN Stack E-Commerce Website
+# Gadget Hub - MERN Stack Learning Project
 
-A full-stack e-commerce application built with the MERN stack (MongoDB, Express, React, Node.js) for selling computers, electronic devices, and other gadgets.
+A full-stack e-commerce application built with the MERN stack (MongoDB, Express, React, Node.js) to learn and practice modern web development. This project demonstrates how to build a complete e-commerce platform with product catalog, shopping cart, user authentication, and admin order management.
 
 ## Project Structure
 
